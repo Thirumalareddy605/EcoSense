@@ -1,0 +1,7 @@
+streamlit>=1.38
+pandas>=2.2
+numpy>=1.26
+plotly>=5.24
+google-genai>=1.67.0
+reportlab>=4.2
+python-dotenv>=1.0

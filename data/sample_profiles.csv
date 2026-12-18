@@ -1,0 +1,6 @@
+profile_name,transport_mode,daily_distance,travel_days,public_transport_km,public_transport_mode,monthly_electricity,household_members,monthly_gas,renewable_percent,electricity_tariff,waste_kg,recycling_percent,food_waste_kg
+Car-dependent individual,Petrol car,35,5,0,Bus,180,2,400,10,0.30,5,20,1.0
+Public transport commuter,Bus,25,5,15,Train,140,2,300,30,0.30,4,45,0.7
+High household electricity consumer,Walking,3,5,5,Bus,500,1,100,5,0.30,4,25,0.8
+Meat-intensive dietary profile,Diesel car,10,4,0,Bus,160,2,250,10,0.30,5,20,1.2
+Environmentally conscious individual,Bicycle,10,5,10,Train,80,1,100,100,0.30,2,90,0.2

@@ -1,0 +1,20 @@
+category,activity,emission_factor,unit,source,reference_year,geographic_region,emission_boundary
+Transportation,Petrol car,0.17082,kg CO2e per vehicle-km,UK DESNZ 2024 Greenhouse Gas Reporting Conversion Factors,2024,United Kingdom,Well-to-wheel
+Transportation,Diesel car,0.20920,kg CO2e per vehicle-km,UK DESNZ 2024 Greenhouse Gas Reporting Conversion Factors,2024,United Kingdom,Well-to-wheel
+Transportation,Electric vehicle,0.05200,kg CO2e per vehicle-km,UK DESNZ 2024 Greenhouse Gas Reporting Conversion Factors,2024,United Kingdom,Well-to-wheel
+Transportation,Bus,0.10346,kg CO2e per passenger-km,UK DESNZ 2024 Greenhouse Gas Reporting Conversion Factors,2024,United Kingdom,Well-to-wheel
+Transportation,Train,0.03549,kg CO2e per passenger-km,UK DESNZ 2024 Greenhouse Gas Reporting Conversion Factors,2024,United Kingdom,Well-to-wheel
+Transportation,Motorcycle,0.11355,kg CO2e per vehicle-km,UK DESNZ 2024 Greenhouse Gas Reporting Conversion Factors,2024,United Kingdom,Well-to-wheel
+Transportation,Bicycle,0.00000,kg CO2e per vehicle-km,Zero operational emissions assumption; lifecycle factors excluded,2024,United Kingdom,Operational
+Transportation,Walking,0.00000,kg CO2e per passenger-km,Zero operational emissions assumption; lifecycle factors excluded,2024,United Kingdom,Operational
+Household Energy,Electricity,0.20705,kg CO2e per kWh,UK DESNZ 2024 Greenhouse Gas Reporting Conversion Factors,2024,United Kingdom,Well-to-wheel
+Household Energy,Natural gas,0.18316,kg CO2e per kWh,UK DESNZ 2024 Greenhouse Gas Reporting Conversion Factors,2024,United Kingdom,Well-to-wheel
+Food,Beef,27.00000,kg CO2e per kg,Poore and Nemecek 2018 Science 360 987-992,2018,Global,Life-cycle median
+Food,Chicken,6.90000,kg CO2e per kg,Poore and Nemecek 2018 Science 360 987-992,2018,Global,Life-cycle median
+Food,Fish,5.10000,kg CO2e per kg,Poore and Nemecek 2018 Science 360 987-992,2018,Global,Life-cycle median
+Food,Dairy,2.50000,kg CO2e per kg,Poore and Nemecek 2018 Science 360 987-992,2018,Global,Life-cycle median
+Food,Rice,2.70000,kg CO2e per kg,Poore and Nemecek 2018 Science 360 987-992,2018,Global,Life-cycle median
+Food,Vegetables,0.45000,kg CO2e per kg,Poore and Nemecek 2018 Science 360 987-992,2018,Global,Life-cycle median
+Food,Plant-based alternatives,1.20000,kg CO2e per kg,Poore and Nemecek 2018 Science 360 987-992,2018,Global,Life-cycle median
+Waste,General waste,0.02160,kg CO2e per kg,UK DESNZ 2024 Greenhouse Gas Reporting Conversion Factors,2024,United Kingdom,Waste disposal
+Waste,Recycled waste avoided,0.02160,kg CO2e avoided per kg,UK DEFRA waste management assumptions,2024,United Kingdom,Avoided disposal
